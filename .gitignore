@@ -1,4 +1,6 @@
 thunderbird-reading-width.xpi
+/dist/
 .timetracker
 .copilot/usage_metadata.json
 .copilot/usage.jsonl
+.DS_Store
